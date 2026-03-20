@@ -2,6 +2,7 @@ services:
   - type: web
     name: agrimarket-backend
     env: node
+    plan: free
     rootDir: backend
     buildCommand: npm install
     startCommand: node server.js
@@ -12,6 +13,7 @@ services:
   - type: web
     name: agrimarket-ml
     env: python
+    plan: free
     rootDir: ml-service
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
